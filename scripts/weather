@@ -1,0 +1,4 @@
+#!/bin/bash
+
+# Fetch the weather for Cincinnati using wttr.in
+curl wttr.in/Cincinnati

@@ -1,0 +1,8 @@
+#!/bin/bash
+
+msg="${1:-adding..}"
+
+git pull
+git add .
+git commit -m "$msg"
+git push
